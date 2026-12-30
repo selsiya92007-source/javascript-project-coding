@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hotel Booking Interface</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>🏨 Hotel Booking Interface</h1>
+        <p>Book your perfect stay</p>
+
+        <form id="bookingForm">
+
+            <label>Guest Name</label>
+            <input type="text" id="name"
+                placeholder="Enter your name" required>
+
+            <label>Email Address</label>
+            <input type="email" id="email"
+                placeholder="Enter your email" required>
+
+            <label>Check-in Date</label>
+            <input type="date" id="checkin" required>
+
+            <label>Check-out Date</label>
+            <input type="date" id="checkout" required>
+
+            <label>Room Type</label>
+            <select id="room" required>
+                <option value="">Select Room Type</option>
+                <option value="1500">Single Room - ₹1500</option>
+                <option value="2500">Double Room - ₹2500</option>
+                <option value="4000">Deluxe Room - ₹4000</option>
+                <option value="6000">Suite Room - ₹6000</option>
+            </select>
+
+            <label>Number of Guests</label>
+            <input type="number" id="guests"
+                min="1" max="10" value="1" required>
+
+            <button type="submit">Book Now</button>
+
+        </form>
+
+        <div id="result"></div>
+
+        <footer>
+            Developed by PAVANA SREE S | 25BIT037
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
